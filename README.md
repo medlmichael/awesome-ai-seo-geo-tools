@@ -187,6 +187,7 @@ Tools for tracking how brands, websites, or content appear across search and AI-
 - [Google Analytics](https://analytics.google.com/) - Web analytics platform for tracking website traffic and user behavior.
 - [Plausible Analytics](https://plausible.io/) - Privacy-friendly web analytics platform.
 - [Fathom Analytics](https://usefathom.com/) - Privacy-focused web analytics platform.
+- [Cytd](https://www.cytd.ai/) - Tracks how a business appears in ChatGPT, Gemini, Perplexity, and Copilot answers, with a managed service that implements the fixes.
 
 ---
 
@@ -295,6 +296,3 @@ If your tool is listed here, you can add this badge to your README or website:
 [![Listed on Awesome AI SEO & GEO Tools](https://img.shields.io/badge/listed%20on-Awesome%20AI%20SEO%20%26%20GEO%20Tools-0ca9ed)](https://raghav453.github.io/awesome-ai-seo-geo-tools/)
 
 ## Star History
-
-
-
