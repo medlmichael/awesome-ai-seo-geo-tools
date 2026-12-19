@@ -296,3 +296,6 @@ If your tool is listed here, you can add this badge to your README or website:
 [![Listed on Awesome AI SEO & GEO Tools](https://img.shields.io/badge/listed%20on-Awesome%20AI%20SEO%20%26%20GEO%20Tools-0ca9ed)](https://raghav453.github.io/awesome-ai-seo-geo-tools/)
 
 ## Star History
+
+
+
